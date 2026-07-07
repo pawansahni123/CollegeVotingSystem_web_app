@@ -1,7 +1,6 @@
 import 'package:college_voting_system/Frunted_code/Homepage.dart';
 import 'package:college_voting_system/Frunted_code/MenHome.dart';
 import 'package:college_voting_system/Frunted_code/SingUp.dart';
-import 'package:college_voting_system/Frunted_code/Singin.dart';
 import 'package:college_voting_system/firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
