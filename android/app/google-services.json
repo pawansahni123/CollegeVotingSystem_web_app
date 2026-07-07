@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "986914673686",
+    "project_id": "collegevotingsystem",
+    "storage_bucket": "collegevotingsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986914673686:android:46f174b6b7e51137421137",
+        "android_client_info": {
+          "package_name": "com.example.college_voting_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTwPb-SwJzd9Tv-GwVsWpRE6_w78AVSmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

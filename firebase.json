@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "collegevotingsystem",
+          "appId": "1:986914673686:android:46f174b6b7e51137421137",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "collegevotingsystem",
+          "configurations": {
+            "android": "1:986914673686:android:46f174b6b7e51137421137",
+            "ios": "1:986914673686:ios:8c3a8d28061eff7d421137",
+            "macos": "1:986914673686:ios:8c3a8d28061eff7d421137",
+            "web": "1:986914673686:web:c39e88f43ccbc249421137",
+            "windows": "1:986914673686:web:a340b2a11778667e421137"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
